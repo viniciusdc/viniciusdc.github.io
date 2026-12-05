@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "cspell": "^10.5.2",
+    "cspell": "^10.7.0",
     "lighthouse": "^13.6.0",
     "shadcn": "^4.23.1",
     "typescript": "^6.0.3"
